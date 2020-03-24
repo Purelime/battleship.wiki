@@ -4,7 +4,7 @@ Welcome to the BattleShip wiki!
 2. [Overview of the Gameplay](#Overview-of-the-Gameplay)
 3. [Game Screen and Flow](#Game-Screen-and-Flow)
 4. [User Interface](#User-Interface)
-5. [Gameplay](#Gameplay-Of-BattleShip) 
+5. [Gameplay](#Gameplay) 
 6. [Assets](#Assets)
 
 ## Team and Title Details

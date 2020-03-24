@@ -7,10 +7,15 @@
 
 
 ## Team and Title Details
-aa aa
+Stefanus Liono - Team Leader
+Vanya
+Vincent
+Evan
 
 ## Overview of the gameplay
 asdf
+
+
 
 
 

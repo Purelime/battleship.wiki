@@ -82,6 +82,10 @@ https://en.wikipedia.org/wiki/Battleship_(game)
 
 ## Assets
 
-
-
-
+1. Ship textures
+2. Sound Effects
+3. Water Textures
+4. Explosion Effects
+5. "Miss" water splash Effects
+6. Damaged ship textures
+7. Destroyed ship textures

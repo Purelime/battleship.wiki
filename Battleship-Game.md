@@ -19,6 +19,9 @@ The game is played on four grids, two for each player. The grids are typically s
 Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The type of the ship determines the number of squares for each ship. The ships cannot overlap (i.e., only one ship can occupy any given square in the grid). The types and numbers of ships allowed are the same for each player. These may vary depending on the rules.
 
 ## Game Screen and Flow
+This is the start of the game and this
+
+![](https://i.ytimg.com/vi/fI_kGKh4Bsw/maxresdefault.jpg)
 
 ## User Interface
 
@@ -50,31 +53,8 @@ This is a screenshot taken when the player's attacks miss on the enemy's ship. I
 
 This is a screenshot taken when the enemy's attacks miss on the player's ship. It also will turn the player's area into a dot with the yellow background colour.
 
-## Gameplay Of BattleShip
 
-Before the game starts
-Each player must
-* secretly arranges their ships on their own grid
-* the ships can be arranged either horizontally or vertically
-* the ships can't overlap. (a ship can't occupy a given square that is occupied by another ship)
-* Different Ship have different Sizes
-
-**Class of Ship / Size**
-  1. Carrier      _5_
-  2. Battleship   _4_
-  3. Cruiser      _3_
-  4. Submarine    _3_
-  5. Destroyer    _2_
-
-(Note: there are many variations of the game, the ships' size and the number of ships allowed on the grid may be different)
-
-The game starts in a series of rounds. Each player takes a turn announcing the square they want to shot at. The opponent will announce whether or not the square is occupied by a ship.
-
-If it's a "hit" the player, who got hit, must mark it on their grid. Each player will keep track of their "hits" or "misses" by marking the square with a red pen for hit and/or another pen can be used to mark a "miss". When all of the squares of a ship have been hit, the player, who owns the ship, announce the sinking ships.
-If one of the player's ships have been sunk, that player will lose the game. If both players' ships are all sunk by the round, the game is a draw. 
-
-reference
-https://en.wikipedia.org/wiki/Battleship_(game)
+## Gameplay
 
 ## Assets
 

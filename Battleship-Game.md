@@ -48,7 +48,7 @@ This is a screenshot taken when the player's attacks miss on the enemy's ship. I
 
 [[https://github.com/Purelime/BattleShip/blob/master/miss%20(player's%20ship).PNG]]
 
-This is a screenshot taken when the enemy's attacks miss on the player's ship. It also will turn the player's area into a dot with yellow background colour.
+This is a screenshot taken when the enemy's attacks miss on the player's ship. It also will turn the player's area into a dot with the yellow background colour.
 
 
 ## Gameplay

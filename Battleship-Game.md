@@ -22,6 +22,35 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 ## User Interface
 
+1. [Game Screen](#Game-Screen)
+2. [Hit](#Hit)
+3. [Miss](#Miss)
+
+
+## Game Screen
+[[https://github.com/Purelime/battleship/blob/master/game%20screen.PNG]]
+
+This is the initial screen seen upon startup of the game. The program randomly placed for the player's ships and the enemy's ships. It is separated into two sides, which is the player's ships are on the left side, and the enemy's ships are on the right side. Player attack enemy by click one area of the enemy side. The player will also see attacks against himself drawn on that side of the screen when he begins to crossfire with the enemy. Finally, his attacks will be shown on the right hand of the screen, the second graph. Attacks will show up a red cross-block if they hit, and a dot with yellow background colour if they miss.
+
+## Hit
+[[https://github.com/Purelime/BattleShip/blob/master/hit%20(enemy's%20ship).PNG]]
+
+This is a screenshot taken when the player's attacks hit on the enemy's ship. It will turn the enemy's area into red cross-block.
+
+[[https://github.com/Purelime/BattleShip/blob/master/hit%20(player's%20ship).PNG]]
+
+This is a screenshot taken when the enemy's attacks hit on the player's ship. It also will turn the player's area into red cross-block
+
+## Miss
+[[https://github.com/Purelime/BattleShip/blob/master/miss%20(enemy's%20ship).png]]
+
+This is a screenshot taken when the player's attacks miss on the enemy's ship. It will turn the enemy's area into a dot.
+
+[[https://github.com/Purelime/BattleShip/blob/master/miss%20(player's%20ship).PNG]]
+
+This is a screenshot taken when the enemy's attacks miss on the player's ship. It also will turn the player's area into a dot with yellow background colour.
+
+
 ## Gameplay
 
 ## Assets

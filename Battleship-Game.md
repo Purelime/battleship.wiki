@@ -10,7 +10,7 @@ Welcome to the BattleShip wiki!
 ## Team and Title Details
 1. Stefanus Liono - Team Leader 
 2. Vanya
-3. Vincent
+3. Vincent Abraham Taufik
 4. Evan
 
 ## Overview of the Gameplay

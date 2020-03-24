@@ -8,7 +8,7 @@ Welcome to the BattleShip wiki!
 6. [Assets](#Assets)
 
 ## Team and Title Details
-1. Stefanus Liono - Team Leader 
+1. Stefanus Liono - Team Leader - 102447641
 2. Vanya
 3. Vincent Abraham Taufik - 102614403
 4. Evan

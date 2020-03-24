@@ -20,9 +20,34 @@ The game is played on four grids, two for each player. The grids are typically s
 Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The type of the ship determines the number of squares for each ship. The ships cannot overlap (i.e., only one ship can occupy any given square in the grid). The types and numbers of ships allowed are the same for each player. These may vary depending on the rules.
 
 ## Game Screen and Flow
-This is the start of the game and this
+This is the display screen containing the menu. There is space to enter your name and on top bar there are other options for new game and so forth.
 
-![](https://i.ytimg.com/vi/fI_kGKh4Bsw/maxresdefault.jpg)
+![](https://github.com/ivychiew/Battleship/wiki/splashupdated.png)
+
+
+![](https://i.pinimg.com/originals/15/dc/7c/15dc7c8870a8d599ad314db54d12fe9c.jpg)
+
+Both teams receive empty grids and choice of ships for player 1 to place on their individual grid. The opponent needs to draw x on their grid to signify their moves in the game.
+
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/1200px-Battleship_game_board.svg.png)
+
+The next gameplay joins the grids to show the ships placed by player 1 and the crosses from opponent. Shows which ships are damaged and what shots are missed (by the opponent).
+
+![](https://lh3.googleusercontent.com/proxy/JYJO7pekdsCFGEmilcG0hOD637IZxSSjF0cQ035BRxrz7UhL4XkGNODgZMWanW7KfsOxgBNWkFqIk2EIchZWImuD28h9tQEHTt4-vkQUfmpaj2Ij5EW2gSPI5qH51F--)
+
+Final screen shows player the score and give the option to play again. This is the final screen.
+
+
+
+
+
+
+
+
+
+
+
 
 ## User Interface
 

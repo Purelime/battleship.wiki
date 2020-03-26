@@ -42,6 +42,7 @@ Final screen shows player the score and give the option to play again. This is t
 
 
 
+![](https://github.com/ivychiew/Battleship/wiki/endgamescore.png)
 
 
 

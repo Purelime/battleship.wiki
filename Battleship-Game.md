@@ -6,8 +6,8 @@ Welcome to the BattleShip wiki!
 4. [User Interface](#User-Interface)
 5. [Gameplay](#Gameplay) 
 6. [Assets](#Assets)
-
-[Files Description](#Files-Description)
+7. [Files Description](#Files-Description)
+8. [Tools for Conversion](#Tools-for-Conversion)
 
 ## Team and Title Details
 1. Stefanus Liono - Team Leader - 102447641
@@ -261,3 +261,12 @@ _Description_: This folder contains all the images of the battleship game.
 * Panels folder
 
 _Description_: This folder contains the FileDialog of the battleship game.
+
+## Tools for Conversion
+
+Tools that can be used:
+
+* Carlosag Code Translator: [Link](https://www.carlosag.net/tools/codetranslator/)
+* Telerik Code Converter: [Link](https://converter.telerik.com/)
+* Developer Fusion: [Link](https://www.developerfusion.com/tools/convert/vb-to-csharp/)
+* IC Sharp Code Converter: [Link](https://codeconverter.icsharpcode.net/)

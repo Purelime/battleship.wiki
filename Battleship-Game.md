@@ -6,6 +6,7 @@ Welcome to the BattleShip wiki!
 4. [User Interface](#User-Interface)
 5. [Gameplay](#Gameplay) 
 6. [Assets](#Assets)
+
 [Files Description](#Files-Description)
 
 ## Team and Title Details

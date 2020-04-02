@@ -8,6 +8,7 @@ Welcome to the BattleShip wiki!
 6. [Assets](#Assets)
 7. [Files Description](#Files-Description)
 8. [Tools for Conversion](#Tools-for-Conversion)
+9. [Code Documentation](#Code-Documentation)
 
 ## Team and Title Details
 1. Stefanus Liono - Team Leader - 102447641
@@ -270,3 +271,7 @@ Tools that can be used:
 * Telerik Code Converter: [Link](https://converter.telerik.com/)
 * Developer Fusion: [Link](https://www.developerfusion.com/tools/convert/vb-to-csharp/)
 * IC Sharp Code Converter: [Link](https://codeconverter.icsharpcode.net/)
+
+## Code Documentation
+
+Looking through the codebase, the program is currently quite well-documented structure-wise however the comments may need to be updated if there are any changes in-game logic. Comments are currently in an XML format, providing additional context to the comments and allowing integration with visual studio. The XML needs to be adjusted to work with C# however it appears that just replacing the triple apostrophes with triple slashes should work, however further integration work may be required.

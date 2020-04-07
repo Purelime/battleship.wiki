@@ -10,6 +10,7 @@ Welcome to the BattleShip wiki!
 8. [Tools for Conversion](#Tools-for-Conversion)
 9. [Code Documentation](#Code-Documentation)
 10. [Coding Standard](#Coding-Standard)
+11. [TODO, BUG or FIXME)(#TODO,-BUG,-or-FIXME)
 
 ## Team and Title Details
 1. Stefanus Liono - Team Leader - 102447641
@@ -352,3 +353,55 @@ Implicitly Typed Local Variables
 * Align query clauses under the from clause.
 * Use where clauses before other query clauses to ensure that later query clauses operate on the reduced, filtered set of data.
 * Use multiple from clauses instead of a join clause to access inner collections. For example, a collection of Student objects might each contain a collection of test scores. When the following query is executed, it returns each score that is over 90, along with the last name of the student who received the score.
+
+## TODO, BUG or FIXME
+
+This document consists of the list of TODO, BUG or FIXME comments in the code base everyone should know about.
+
+*List of all files*
+
+- DeploymentController.vb
+
+-----Line 118: FIXME
+
+-----Line 119: FIXME
+
+-----Line 122: FIXME
+
+-----Line 123: FIXME
+
+-----Line 133: BUG
+
+-----Line 134: BUG
+
+-----Line 135: BUG
+
+-----Line 138: FIXME
+
+-----Line 139: FIXME
+
+-----Line 146: FIXME
+
+-----Line 147: FIXME
+
+- GameController.vb
+
+-----Line 84: FIXME
+
+-----Line 96: FIXME
+
+- MenuController.vb
+
+-----Line 117: TODO
+
+-----Line 127: TODO
+
+-----Line 140: TODO
+
+-----Line 175: BUG
+
+- UtilityFunctions.vb
+
+-----Line 101: TODO
+
+-----Line 121: BUG
